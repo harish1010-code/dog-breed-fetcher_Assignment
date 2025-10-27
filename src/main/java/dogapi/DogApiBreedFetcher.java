@@ -24,7 +24,7 @@ public class DogApiBreedFetcher implements BreedFetcher {
      * @throws BreedNotFoundException if the breed does not exist (or if the API call fails for any reason)
      */
     @Override
-    public List<String> getSubBreeds(String breed) {
+    public List<String> getSubBreeds  (String breed) throws BreedFetcher.BreedNotFoundException {
         // return statement included so that the starter code can compile and run.
         String url="https://dog.ceo/api/breed/"+breed.toLowerCase()+"/list";
         Request request=new Request.Builder().url(url).build();
